@@ -1,0 +1,24 @@
+1. https://machinelearningmastery.com/what-are-word-embeddings/
+2. https://www.kaggle.com/code/maya01/fakevstrue-bow-tfidf-lstm-100    				(BOW,tfidf,LSTM[~100%])			***
+3. https://www.kaggle.com/code/schorsi/real-or-fake-news-with-bag-of-words			Bag of Words
+4. https://www.kaggle.com/code/madz2000/nlp-using-glove-embeddings-99-87-accuracy		GloVe Embeddings
+5. https://www.kaggle.com/code/atishadhikari/fake-news-cleaning-word2vec-lstm-99-accuracy	Word2Vec+LSTM   w2v***
+6. https://nlp.stanford.edu/projects/glove/ 							GloVe
+7. https://www.kaggle.com/code/mohiteud/machine-learning-for-fake-news-detection
+8. https://www.kaggle.com/code/benroshan/fake-news-classifier-lstm
+
+Word Vectorize: -Word2Vec
+		-Tfidf
+      		-GloVe
+		-BOW
+
+WxynqKsmBuYGTNhThBe9
+
+nltk.download('stopwords')
+nltk.download('wordnet')
+nltk.download('averaged_perceptron_tagger')
+nltk.download('omw-1.4')
+
+!pip install gensim
+
+!pip install tensorflow
